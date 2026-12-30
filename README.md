@@ -1,122 +1,201 @@
- <div align="center">
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:D71920,100:000000&height=220&section=header&text=KESH%20U%20DOT%20IN&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CODE%20%7C%20CREATE%20%7C%20BUILD&descAlignY=60&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,55:A90F15,100:D71920&height=240&section=header&text=KESH%20U%20DOT%20IN&fontSize=56&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=STOP%20SCROLLING.%20START%20BUILDING.&descSize=18&descAlignY=58" width="100%" alt="KESH U DOT IN. Stop scrolling. Start building." />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2500&pause=800&color=D71920&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Keshav+Kumar;Aspiring+Full+Stack+Developer;React+%7C+Redux+%7C+JavaScript;Building+Real+World+Projects;Stop+Scrolling.+Start+Building."/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=900&color=D71920&center=true&vCenter=true&width=650&height=50&lines=Keshav+Kumar;Full+Stack+Developer+in+Progress;React+Developer;Building+Real+World+Projects;Software+Engineer+Aspirant" alt="Keshav Kumar, Full Stack Developer in Progress, React Developer" />
 
-<br/>
+**Building garment manufacturing software with React · Learning Java DSA**
 
-<img src="https://komarev.com/ghpvc/?username=ske5hav&label=PROFILE+VIEWS&color=D71920&style=for-the-badge"/>
+[Projects](#featured-projects) · [Skills](#technical-skills) · [Experience](#professional-experience) · [Connect](#connect)
 
 </div>
 
----
+## Introduction
 
-## 🔴 ABOUT ME
+Hi, I’m **Keshav Kumar** (Keshu), an aspiring Full Stack Developer from **Gurugram, Haryana, India**. I bring a background in manufacturing operations, ERP systems, MIS reporting and production management, and I’m transitioning into professional software engineering.
 
-- 👨‍💻 I'm Keshav Kumar.
-- 🚀 Aspiring Full Stack Developer.
-- 🌱 Learning React.js, Redux, Node.js and Express.js.
-- 💻 Practicing JavaScript and Data Structures & Algorithms.
-- 🎯 Goal: Become a Software Development Engineer (SDE).
-- 🔥 Believe in learning, building and improving every day.
+## About Me
 
----
+- I enjoy building real-world applications and solving programming problems.
+- I share my development journey as **KESH U DOT IN**.
+- **Career goal:** Software Development Engineer at a product-based technology company.
+- **Long-term goal:** AI Engineering and Research.
 
-## ⚡ TECH STACK
+## Current Learning Journey
+
+| Focus | What I’m working on |
+| :--- | :--- |
+| Core | Java, Data Structures and Algorithms |
+| Practice | Problem solving on LeetCode |
+| Building | Full stack web applications |
+
+## Technical Skills
+
+| Area | Technologies |
+| :--- | :--- |
+| **Frontend** | HTML5, CSS3, JavaScript, React.js, Redux, React Router, Context API, Axios, React Hook Form |
+| **Backend** | Node.js, Express.js, REST APIs, JWT, RBAC |
+| **Database** | PostgreSQL, MySQL, MongoDB, Sequelize |
+| **Learning** | Java DSA, Data Structures, Algorithms, Problem Solving |
+
+## Tools and Technologies
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,redux,nodejs,express,mongodb,mysql,git,github,vscode&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,redux,nodejs,express,java,postgres,mysql,mongodb,sequelize,git,github,vscode,postman&perline=8&theme=dark" alt="HTML, CSS, JavaScript, React, Redux, Node.js, Express, Java, PostgreSQL, MySQL, MongoDB, Sequelize, Git, GitHub, VS Code, Postman" />
 
 </div>
 
----
+## Featured Projects
 
-## 🔥 MY PROJECTS
+### 01 · YaMaSkill’s
+**Garment Workforce Management**
 
-### 🏭 YaMaSkill's – Garment Workforce Management
+A workforce skill and training management application designed for garment manufacturing.
 
-A workforce skill management application designed for garment manufacturing.
+- Employee, department and operations management
+- ILUO skills matrix and employee skill scoring
+- Training management and certificate generation
+- Yamazumi analysis and workforce allocation
+- Production workforce analytics
 
-🔗 [View Live Project](https://yamaskilss.vercel.app/)
+**Stack:** React.js · JavaScript · Context API · CSS
 
-### 🏢 ARYAN ERP – Production Management
+[**Live Demo**](https://yamaskilss.vercel.app/) · [**Source Code**](https://github.com/ske5hav/YAMASKILSS)
 
-Garment manufacturing production management project.
+### 02 · ARYAN ERP
+**Garment Production Management**
 
-🔗 [Explore My GitHub Repositories](https://github.com/ske5hav?tab=repositories)
+A garment manufacturing ERP and production management application.
 
----
+- Client order management, production planning and Gantt chart
+- Cutting, embroidery / printing, stitching and finishing
+- Production delay and inventory management
+- Production reports and dashboard
 
-## 📊 GITHUB PERFORMANCE
+**Stack:** React.js · JavaScript · Context API · Axios · React Hook Form
+
+**Planned backend (not yet implemented):** Node.js · Express.js · PostgreSQL · Sequelize · JWT · RBAC
+
+[**Source Code**](https://github.com/ske5hav/ERP-PRODUCTION)
+
+## GitHub Statistics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ske5hav&show_icons=true&theme=dark&title_color=D71920&icon_color=D71920&border_color=D71920&bg_color=000000"/>
+<img src="https://github-stats-extended.vercel.app/api?username=ske5hav&show_icons=true&hide_border=true&bg_color=111111&title_color=D71920&icon_color=D71920&text_color=FFFFFF" width="49%" alt="GitHub profile statistics for ske5hav" />
+<img src="https://streak-stats.demolab.com?user=ske5hav&hide_border=true&background=111111&ring=D71920&fire=D71920&currStreakLabel=D71920&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=A1A1AA&dates=A1A1AA" width="49%" alt="GitHub contribution streak" />
 
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=ske5hav&theme=dark&ring=D71920&fire=D71920&currStreakLabel=D71920&border=D71920&background=000000"/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ske5hav&layout=compact&hide_border=true&bg_color=111111&title_color=D71920&text_color=FFFFFF" width="49%" alt="Most used languages" />
 
-<br/>
+<br />
 
-<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ske5hav&layout=compact&theme=dark&title_color=D71920&border_color=D71920&bg_color=000000"/>
-
-</div>
-
----
-
-## 🐍 CONTRIBUTION SNAKE
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/ske5hav/ske5hav/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+<img src="https://img.shields.io/github/followers/ske5hav?style=flat-square&label=Followers&color=D71920&labelColor=111111" alt="GitHub followers" />
+<img src="https://komarev.com/ghpvc/?username=ske5hav&style=flat-square&color=D71920&label=Profile+Views" alt="Profile views" />
 
 </div>
 
----
-
-## 💻 CODING PROFILES
+## LeetCode Dashboard
 
 <div align="center">
 
 <a href="https://leetcode.com/u/skeshav7050/">
-<img src="https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=leetcode&logoColor=D71920"/>
+  <img src="https://leetcard.jacoblin.cool/skeshav7050?theme=dark&ext=heatmap" width="70%" alt="LeetCode statistics, difficulty breakdown and submission heatmap" />
 </a>
 
-<a href="https://github.com/ske5hav">
-<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://linkedin.com/in/keshav-kumar-320485282/">
-<img src="https://img.shields.io/badge/LinkedIn-D71920?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+[View my LeetCode profile](https://leetcode.com/u/skeshav7050/)
 
 </div>
 
----
-
-## 🤝 CONNECT WITH ME
+## GitHub Contribution Graph
 
 <div align="center">
 
-<a href="https://linkedin.com/in/keshav-kumar-320485282/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-D71920?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/ske5hav">
-<img src="https://img.shields.io/badge/GitHub-Follow-000000?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<img src="https://ghchart.rshah.org/D71920/ske5hav" width="100%" alt="GitHub contribution calendar for ske5hav" />
 
 </div>
 
----
+## Contribution Snake
 
 <div align="center">
 
-### 🔴 LEARN. BUILD. CREATE. REPEAT.
+<img src="https://raw.githubusercontent.com/ske5hav/ske5hav/output/snake.svg" width="100%" alt="Snake animation moving across my contribution graph" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&pause=1000&color=D71920&center=true&vCenter=true&width=500&lines=Code+Today.+Lead+Tomorrow.;Dream+Big.+Build+Bigger.;Stop+Scrolling.+Start+Building."/>
+</div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:D71920,100:000000&height=120&section=footer" width="100%"/>
+## GitHub Trophies
+
+<div align="center">
+
+<img src="https://img.shields.io/github/stars/ske5hav?style=for-the-badge&label=Total%20Stars&color=D71920&labelColor=111111" alt="Total stars earned on GitHub" />
+
+[See my GitHub achievements](https://github.com/ske5hav?tab=achievements)
+
+</div>
+
+## Professional Experience
+
+My industry background before moving into software development:
+
+| Organisation | Role / Area |
+| :--- | :--- |
+| **Aryan Apparels Pvt. Ltd.** | Senior ERP Executive (Admin) |
+| **TDK** | CDO / Control Room / Desk Officer |
+| **Nippon Paint** (through Logisys) | MIS Executive |
+| **Amazon Warehouse** (through G4S) | Warehouse Operations |
+| **Honda, Faridabad** | Junior Executive |
+| **Swati Exim Pvt. Ltd.** | Fabric Store Executive |
+| **Karika India Pvt. Ltd.** | ERP Executive / Accessories Manager |
+| **Paragon Apparels Pvt. Ltd.** | ERP Executive, Dispatch and Costing |
+
+<details>
+<summary><b>Responsibilities at Aryan Apparels</b></summary>
+
+- iVision ERP and IT operations
+- Inventory, production, costing and dispatch
+- MIS reporting and master data management
+- Coordination across production, purchase and admin
+
+</details>
+
+## Education
+
+| Qualification | Institution |
+| :--- | :--- |
+| **BCA** | Teerthanker Mahaveer University |
+| **ADCA** (April 2021 – April 2022) | Robotics Computer Institute, Begusarai |
+| **Commerce** | NIOS |
+| **School** | Rameshwar High School, Rajnagar, Bihar |
+
+## Content Creation
+
+**KESH U DOT IN** is my creator brand, covering:
+
+- React tutorials and JavaScript learning
+- Full stack development and real-world projects
+- My coding journey and developer lifestyle
+- Life as a working professional in Gurugram
+
+## Connect
+
+<div align="center">
+
+<a href="https://www.youtube.com/@keshudotin/"><img src="https://img.shields.io/badge/YouTube-D71920?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+<a href="https://www.instagram.com/keshudotin/"><img src="https://img.shields.io/badge/Instagram-111111?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://www.linkedin.com/in/keshav-kumar-320485282/"><img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="https://github.com/ske5hav"><img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://leetcode.com/u/skeshav7050/"><img src="https://img.shields.io/badge/LeetCode-111111?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
+
+</div>
+
+## Contact
+
+For software development opportunities, project feedback or collaboration, [message me on LinkedIn](https://www.linkedin.com/in/keshav-kumar-320485282/).
+
+<div align="center">
+
+**STOP SCROLLING. START BUILDING.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,55:A90F15,100:D71920&height=130&section=footer&animation=twinkling" width="100%" alt="Animated footer" />
 
 </div>
