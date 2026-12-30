@@ -4,57 +4,34 @@
 
 **Building garment manufacturing software with React · Learning Java DSA**
 
-[Projects](#featured-projects) · [Skills](#technical-skills) · [Experience](#professional-experience) · [Connect](#connect)
+[Projects](#featured-projects) · [Skills](#technical-skills) · [Stats](#github-statistics) · [Experience](#professional-experience) · [Connect](#connect)
 
 </div>
 
-<a name="introduction"></a>
-<img src="./h-introduction.svg" width="100%" alt="Introduction" />
-
-Hi, I’m **Keshav Kumar** (Keshu), an aspiring Full Stack Developer from **Gurugram, Haryana, India**. I bring a background in manufacturing operations, ERP systems, MIS reporting and production management, and I’m transitioning into professional software engineering.
-
 <a name="about-me"></a>
 <img src="./h-about-me.svg" width="100%" alt="About Me" />
+
+Hi, I’m **Keshav Kumar** (Keshu), an aspiring Full Stack Developer from **Gurugram, Haryana, India**. I bring a background in manufacturing operations, ERP systems, MIS reporting and production management, and I’m transitioning into professional software engineering.
 
 - I enjoy building real-world applications and solving programming problems.
 - I share my development journey as **ske5hav**.
 - **Career goal:** Software Development Engineer at a product-based technology company.
 - **Long-term goal:** AI Engineering and Research.
 
-<a name="current-learning-journey"></a>
-<img src="./h-current-learning-journey.svg" width="100%" alt="Current Learning Journey" />
-
-| Focus | What I’m working on |
-| :--- | :--- |
-| Core | Java, Data Structures and Algorithms |
-| Practice | Problem solving on LeetCode |
-| Building | Full stack web applications |
-
-<a name="technical-skills"></a>
-<img src="./h-technical-skills.svg" width="100%" alt="Technical Skills" />
-
-| Area | Technologies |
-| :--- | :--- |
-| **Frontend** | HTML5, CSS3, JavaScript, React.js, Redux, React Router, Context API, Axios, React Hook Form |
-| **Backend** | Node.js, Express.js, REST APIs, JWT, RBAC |
-| **Database** | PostgreSQL, MySQL, MongoDB, Sequelize |
-| **Learning** | Java DSA, Data Structures, Algorithms, Problem Solving |
-
-<a name="tools-and-technologies"></a>
-<img src="./h-tools-and-technologies.svg" width="100%" alt="Tools and Technologies" />
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,react,redux,nodejs,express,java,postgres,mysql,mongodb,sequelize,git,github,vscode,postman&perline=8&theme=dark" alt="Technology icons" />
-
-</div>
-
 <a name="featured-projects"></a>
 <img src="./h-featured-projects.svg" width="100%" alt="Featured Projects" />
 
 <img src="./projects.svg" width="100%" alt="YaMaSkill’s and ARYAN ERP" />
 
-### YaMaSkill’s
+<div align="center">
+
+**YaMaSkill’s:** [Live Demo](https://yamaskilss.vercel.app/) · [Source Code](https://github.com/ske5hav/YAMASKILSS)　｜　**ARYAN ERP:** [Source Code](https://github.com/ske5hav/ERP-PRODUCTION)
+
+</div>
+
+<details>
+<summary><b>YaMaSkill’s: full details</b></summary>
+
 **Garment Workforce Management**
 
 A workforce skill and training management application designed for garment manufacturing.
@@ -69,7 +46,11 @@ A workforce skill and training management application designed for garment manuf
 
 [**Live Demo**](https://yamaskilss.vercel.app/) · [**Source Code**](https://github.com/ske5hav/YAMASKILSS)
 
-### ARYAN ERP
+</details>
+
+<details>
+<summary><b>ARYAN ERP: full details</b></summary>
+
 **Garment Production Management**
 
 A garment manufacturing ERP and production management application.
@@ -85,17 +66,32 @@ A garment manufacturing ERP and production management application.
 
 [**Source Code**](https://github.com/ske5hav/ERP-PRODUCTION)
 
+</details>
+
+<a name="technical-skills"></a>
+<img src="./h-technical-skills.svg" width="100%" alt="Toolkit" />
+
+<img src="./skills.svg" width="100%" alt="Frontend: HTML5, CSS3, JavaScript, React, Redux, React Router, Context API, Axios, React Hook Form. Backend: Node, Express, REST, JWT, RBAC. Database: PostgreSQL, MySQL, MongoDB, Sequelize. Tools: Git, GitHub, VS Code, Postman. Learning: Java DSA." />
+
 <a name="github-statistics"></a>
 <img src="./h-github-statistics.svg" width="100%" alt="GitHub Statistics" />
 
 <div align="center">
 
 <img src="https://github-stats-extended.vercel.app/api?username=ske5hav&show_icons=true&icon_color=D71920&hide_border=true&bg_color=111111&title_color=D71920&text_color=FFFFFF" width="49%" alt="GitHub statistics" />
-<img src="https://streak-stats.demolab.com?user=ske5hav&hide_border=true&background=111111&ring=D71920&fire=D71920&currStreakLabel=D71920&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=A1A1AA&dates=A1A1AA" width="49%" alt="Contribution streak" />
 <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ske5hav&layout=compact&hide_border=true&bg_color=111111&title_color=D71920&text_color=FFFFFF" width="49%" alt="Most used languages" />
 <br />
+<img src="https://streak-stats.demolab.com?user=ske5hav&hide_border=true&background=111111&ring=D71920&fire=D71920&currStreakLabel=D71920&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=A1A1AA&dates=A1A1AA" width="70%" alt="Contribution streak" />
+<br />
 <img src="https://img.shields.io/github/followers/ske5hav?style=flat-square&label=Followers&color=D71920&labelColor=111111" alt="Followers" />
+<img src="https://img.shields.io/github/stars/ske5hav?style=for-the-badge&label=Total%20Stars&color=D71920&labelColor=111111" alt="Total stars" />
 <img src="https://komarev.com/ghpvc/?username=ske5hav&style=flat-square&color=D71920&label=Profile+Views" alt="Profile views" />
+
+</div>
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/ske5hav/ske5hav/output/snake.svg" width="100%" alt="Contribution snake animation" />
 
 </div>
 
@@ -110,37 +106,13 @@ A garment manufacturing ERP and production management application.
 
 </div>
 
-<a name="github-contribution-graph"></a>
-<img src="./h-github-contribution-graph.svg" width="100%" alt="GitHub Contribution Graph" />
-
-<div align="center">
-
-<img src="https://ghchart.rshah.org/D71920/ske5hav" width="100%" alt="Contribution calendar" />
-
-</div>
-
-<a name="contribution-snake"></a>
-<img src="./h-contribution-snake.svg" width="100%" alt="Contribution Snake" />
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/ske5hav/ske5hav/output/snake.svg" width="100%" alt="Contribution snake animation" />
-
-</div>
-
-<a name="github-trophies"></a>
-<img src="./h-github-trophies.svg" width="100%" alt="GitHub Trophies" />
-
-<div align="center">
-
-<img src="https://img.shields.io/github/stars/ske5hav?style=for-the-badge&label=Total%20Stars&color=D71920&labelColor=111111" alt="Total stars" />
-
-[See my GitHub achievements](https://github.com/ske5hav?tab=achievements)
-
-</div>
-
 <a name="professional-experience"></a>
 <img src="./h-professional-experience.svg" width="100%" alt="Professional Experience" />
+
+<img src="./experience.svg" width="100%" alt="Industry background across eight organisations" />
+
+<details>
+<summary><b>Work history as text</b></summary>
 
 My industry background before moving into software development:
 
@@ -154,6 +126,8 @@ My industry background before moving into software development:
 | **Swati Exim Pvt. Ltd.** | Fabric Store Executive |
 | **Karika India Pvt. Ltd.** | ERP Executive / Accessories Manager |
 | **Paragon Apparels Pvt. Ltd.** | ERP Executive, Dispatch and Costing |
+
+</details>
 
 <details>
 <summary><b>Responsibilities at Aryan Apparels</b></summary>
@@ -175,8 +149,8 @@ My industry background before moving into software development:
 | **Commerce** | NIOS |
 | **School** | Rameshwar High School, Rajnagar, Bihar |
 
-<a name="content-creation"></a>
-<img src="./h-content-creation.svg" width="100%" alt="Content Creation" />
+<a name="connect"></a>
+<img src="./h-connect.svg" width="100%" alt="Connect and learn with me" />
 
 **ske5hav** is my creator brand, covering:
 
@@ -184,9 +158,6 @@ My industry background before moving into software development:
 - Full stack development and real-world projects
 - My coding journey and developer lifestyle
 - Life as a working professional in Gurugram
-
-<a name="connect"></a>
-<img src="./h-connect.svg" width="100%" alt="Connect and learn with me" />
 
 <div align="center">
 
@@ -198,10 +169,11 @@ My industry background before moving into software development:
 
 </div>
 
-<a name="contact"></a>
-<img src="./h-contact.svg" width="100%" alt="Contact" />
+<div align="center">
 
 For software development opportunities, project feedback or collaboration, [message me on LinkedIn](https://www.linkedin.com/in/keshav-kumar-320485282/).
+
+</div>
 
 <div align="center">
 
