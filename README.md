@@ -52,6 +52,8 @@ Hi, I’m **Keshav Kumar** (Keshu), an aspiring Full Stack Developer from **Guru
 <a name="featured-projects"></a>
 <img src="./h-featured-projects.svg" width="100%" alt="Featured Projects" />
 
+<img src="./projects.svg" width="100%" alt="YaMaSkill’s and ARYAN ERP" />
+
 ### YaMaSkill’s
 **Garment Workforce Management**
 
